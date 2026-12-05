@@ -1,37 +1,31 @@
+import java.util.*;
 public class Binary {
-    public static int binarySearch(int[] arr, int target) {
-        int low = 0;
-        int high = arr.length - 1;
+    public static void main(String[] args) {
+        int[] arr = {2,4,8,5,9,1,6,3,7};
+        int target = 3;
 
-        while (low <= high) {
+        Arrays.sort(arr);//After sorting array it would be easy to find the target element.
+
+        int n = arr.length;
+        int low = 0;//Sarting index of array
+        int high = n-1;//Ending index of array 
+        boolean found = false;
+
+        while(low <= high){//This means when low becomes greater than hig it means the target doesn't exist in the array
             int mid = low + (high - low) / 2;
+            if(arr[mid]==target){
+                System.out.println("This is target: "+ mid);
+                found = true;
+                break;
 
-            if (arr[mid] == target) {
-                return mid;
-            } 
-            else if (arr[mid] < target) {
+            }else if (arr[mid]<target){
                 low = mid + 1;
-            } 
-            else {
+            }else{
                 high = mid - 1;
             }
         }
-
-        return -1;
-    }
-
-    public static void main(String[] args) {
-
-        int[] arr = {10, 20, 30, 40, 50, 60, 70};
-        int target = 40;
-
-        int result = binarySearch(arr, target);
-
-        if (result != -1) {
-            System.out.println("Element found at index: " + result);
-        } 
-        else {
-            System.out.println("Element not found");
+        if (!found) {
+            System.out.println("This element doesn't exist in array");
         }
     }
 }
