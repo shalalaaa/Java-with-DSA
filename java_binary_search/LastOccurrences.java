@@ -17,6 +17,6 @@ public class LastOccurrences {
             }
         }
         System.out.println("Sorted Array: " + Arrays.toString(arr));
-        System.out.println("First occurrence of " + target + " is at index: " + index);
+        System.out.println("Last occurrence of " + target + " is at index: " + index);
     }    
 }
