@@ -1,3 +1,6 @@
+//This questiions is to calculate the palimdrome no. 
+// no just numbe but also character that is in the string a string can be of number or character 
+
 public class question_two {
     public static void main(String[] args) {
         int num = 121;
