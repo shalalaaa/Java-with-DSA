@@ -1,3 +1,6 @@
+//this is to see the vowles in string and it would calculate the no. of vowel in the string 
+// thats why we've used count variable to write all the vowel no/.
+
 public class question_one {
     public static void main(String[] args) {
 
