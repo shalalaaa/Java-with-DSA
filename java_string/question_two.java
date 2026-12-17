@@ -14,9 +14,9 @@ public class question_two {
         }
 
         if (original == reverse) {
-            System.out.println("Palindrome Number");
+            System.out.println("palindrome no.");
         } else {
-            System.out.println("Not a Palindrome Number");
+            System.out.println("This is not a plaindrome no.");
         }
     }
 }
