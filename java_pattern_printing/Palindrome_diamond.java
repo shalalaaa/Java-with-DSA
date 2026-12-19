@@ -47,5 +47,6 @@ public class Palindrome_diamond {
 
             System.out.println();
         }
+        sc.close();
     }
 }
