@@ -21,5 +21,6 @@ public class concentricSquareNumber {
             }
             System.out.println();
         }
+        sc.close();
     }
 }
