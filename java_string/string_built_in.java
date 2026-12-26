@@ -16,3 +16,16 @@ public class string_built_in {
         System.out.println(a.endsWith("guru")); //Explainable
     }
 }
+
+        // String a = "Getou Suguru";
+        // a.toUpperCase();
+        // System.out.println(a);
+        // Output:- Getou Suguru  because of imutablity of string and other reason too.
+
+        // CORRECT WAY 
+        // // String a = "Getou Suguru";
+        // // a = a.toUpperCase();
+        // // System.out.println(a);
+
+        // OR 
+        // // System.out.println(s.toUpperCase(a));
