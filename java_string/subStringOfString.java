@@ -30,3 +30,43 @@ public class subStringOfString {
 //         }
 //     }
 // }
+
+
+//output :-
+// g
+// go
+// gop
+// gopi
+// o
+// op
+// opi
+// p
+// pi
+// i
+
+// public class Substring {
+//     public static void main(String[] args) {
+
+//         String s = "gopi";
+
+//         for (int i = 0; i < s.length(); i++) {
+
+//             for (int j = i; j < s.length(); j++) {
+
+//                 for (int k = i + 1; k <= j + 1; k++) {
+//                     System.out.print(s.substring(j, k + j - j));
+//                 }
+//                 System.out.print(s.substring(i, j + 1) + "   ");
+//             }
+
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+//output;-
+// g   go   gop   gopi
+// o   op   opi
+// p   pi
+// i
