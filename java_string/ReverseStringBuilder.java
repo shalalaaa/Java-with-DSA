@@ -22,5 +22,7 @@ public class ReverseStringBuilder {
         StringBuilder sb1 = new StringBuilder("Raghav Garg");
         sb1.reverse();
         System.out.println(sb1);
+        sb.deleteCharAt(1); // This is a costly process because all of the char in string would slide toward one place left fo this is O(n)
+        System.out.println(sb);
     }
 }
