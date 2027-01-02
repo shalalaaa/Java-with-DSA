@@ -18,7 +18,7 @@ public class inputArray {
             }
             System.out.println();
         }
-        sc.close()
+        sc.close();
 ;    }
 }
 
